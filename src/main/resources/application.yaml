@@ -1,0 +1,21 @@
+grpc:
+  server:
+    port: 9090
+    enable-reflection: true
+
+spring:
+  application:
+    name: grpc-unary-service
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    password: Password
+    #url: jdbc:mysql://127.0.0.1:3306/BOOKS
+    url: jdbc:mysql://127.0.0.1:3306/product?enabledTLSProtocols=TLSv1.2&sslMode=PREFERRED&serverTimezone=UTC
+    username: root
+  jpa:
+    hibernate:
+      ddl-auto: none
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+    show-sql: true
